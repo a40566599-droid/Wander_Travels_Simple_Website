@@ -1,0 +1,126 @@
+/* Basic CSS for the Wanderlust website */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f3;
+    color: #333333;
+    margin: 0;
+}
+header {
+    background-color: #dcebdd;
+    text-align: center;
+    padding: 20px;
+}
+header h1 {
+    color: #285b3d;
+    margin-bottom: 5px;
+}
+nav {
+    margin-top: 20px;
+}
+nav a {
+    color: #234b34;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    width: 85%;
+    margin: 25px auto;
+    background-color: white;
+    padding: 20px;
+}
+h2, h3 {
+    color: #285b3d;
+}
+p, li {
+    line-height: 1.6;
+}
+.main-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+}
+.places {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.places div {
+    flex: 1 1 220px;
+    background-color: #f0f5ef;
+    padding: 10px;
+}
+.places img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.gallery img {
+    height: 200px;
+}
+form {
+    background-color: #f0f5ef;
+    padding: 15px;
+}
+input, textarea, select {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+}
+button {
+    background-color: #285b3d;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+}
+footer {
+    background-color: #dcebdd;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+    main {
+        width: 92%;
+        padding: 12px;
+    }
+}
+
+
+/* Gallery pictures */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery div {
+    width: 30%;
+    background-color: #f0f5ef;
+    padding: 10px;
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery h3 {
+    color: #285b3d;
+}
+
+@media (max-width: 600px) {
+    .gallery div {
+        width: 100%;
+    }
+}
